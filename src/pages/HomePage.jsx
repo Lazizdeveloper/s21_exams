@@ -55,7 +55,7 @@ export default function HomePage() {
           </h1>
 
           <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
-            DevOps, C tili, SQL, Algoritmlar, Java va Web protokollari bo'yicha barcha nazariy va amaliy imtihon savollari bitta qulay platformada. 
+            DevOps, C tili, SQL, Algoritmlar, Java, Python va Web protokollari bo'yicha barcha nazariy va amaliy imtihon savollari bitta qulay platformada. 
             O'zingizni sinab ko'ring, vaqt bilan mashq qiling va xatolaringiz ustida ishlang.
           </p>
 

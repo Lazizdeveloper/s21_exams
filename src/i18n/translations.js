@@ -43,6 +43,11 @@ export const translations = {
         desc: "HTTP metodlari, tarmoq protokollari, Core Java, OOP va Collections",
         badge: "30 ta savol (3 tilda)",
       },
+      http_python: {
+        title: "HTTP, Tarmoqlar & Python",
+        desc: "HTTP metodlari, status kodlar, Python asoslari, dekoratorlar, OOP va GIL",
+        badge: "27 ta savol (3 tilda)",
+      },
     },
     actions: {
       startPractice: "Mashqni boshlash",
@@ -95,7 +100,7 @@ export const translations = {
     },
     exam: {
       title: "Haqiqiy imtihon rejimi",
-      rules: "Qoidalar: 30 ta tasodifiy savol, 1 soat (60 daqiqa) vaqt (DevOps: 80%, C / JS / Java / SQL / Algoritmlar: 50%).",
+      rules: "Qoidalar: 30 ta tasodifiy savol, 1 soat (60 daqiqa) vaqt (DevOps: 80%, C / JS / Java / Python / SQL / Algoritmlar: 50%).",
       passingScore: "O'tish chegarasi",
       yourScore: "Sizning natijangiz",
       timeLeft: "Qolgan vaqt",
@@ -176,6 +181,11 @@ export const translations = {
         desc: "Методы HTTP, сетевые протоколы, Core Java, ООП и Collections",
         badge: "30 вопросов (на 3 языках)",
       },
+      http_python: {
+        title: "HTTP, Сети и Python",
+        desc: "Методы HTTP, статус-коды, основы Python, декораторы, ООП и GIL",
+        badge: "27 вопросов (на 3 языках)",
+      },
     },
     actions: {
       startPractice: "Начать тренировку",
@@ -228,7 +238,7 @@ export const translations = {
     },
     exam: {
       title: "Реальный экзаменационный режим",
-      rules: "Правила: 30 случайных вопросов, 1 час (60 минут). DevOps: проходной 80%, C / JS / Java / SQL / Алгоритмы: 50%.",
+      rules: "Правила: 30 случайных вопросов, 1 час (60 минут). DevOps: проходной 80%, C / JS / Java / Python / SQL / Алгоритмы: 50%.",
       passingScore: "Проходной балл",
       yourScore: "Ваш результат",
       timeLeft: "Осталось времени",
@@ -309,6 +319,11 @@ export const translations = {
         desc: "HTTP methods, network protocols, Core Java, OOP, and Collections",
         badge: "30 questions (in 3 languages)",
       },
+      http_python: {
+        title: "HTTP, Networking & Python",
+        desc: "HTTP methods, status codes, Python fundamentals, decorators, OOP, and GIL",
+        badge: "27 questions (in 3 languages)",
+      },
     },
     actions: {
       startPractice: "Start Practice",
@@ -361,7 +376,7 @@ export const translations = {
     },
     exam: {
       title: "Official Exam Simulation",
-      rules: "Rules: 30 randomized questions, 1 hour (60 minutes). DevOps: 80% passing score, C / JS / Java / SQL / Algorithms: 50%.",
+      rules: "Rules: 30 randomized questions, 1 hour (60 minutes). DevOps: 80% passing score, C / JS / Java / Python / SQL / Algorithms: 50%.",
       passingScore: "Passing score",
       yourScore: "Your score",
       timeLeft: "Time Left",

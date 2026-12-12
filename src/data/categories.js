@@ -3,6 +3,7 @@ import cTheoryData from './c_theory.json';
 import sqlData from './sql.json';
 import httpJsData from './http_js.json';
 import httpJavaData from './java.json';
+import httpPythonData from './python.json';
 import algorithmsData from './algorithms.json';
 
 export const DEFAULT_PRACTICE_COUNT = 30;
@@ -65,6 +66,19 @@ export const CATEGORIES = [
     passingScorePercent: 50, // Java/Networking requires 50% to pass
     isMultilingual: true,
     rawQuestions: httpJavaData.questions,
+  },
+  {
+    id: 'http_python',
+    key: 'http_python',
+    icon: 'Code2',
+    color: 'from-sky-500 to-yellow-500',
+    totalQuestions: httpPythonData.questions.length,
+    practiceQuestionCount: httpPythonData.questions.length,
+    examQuestionCount: httpPythonData.questions.length,
+    examDurationMinutes: 60,
+    passingScorePercent: 50, // Python/Networking requires 50% to pass
+    isMultilingual: true,
+    rawQuestions: httpPythonData.questions,
   },
   {
     id: 'sql',

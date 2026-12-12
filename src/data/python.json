@@ -1,0 +1,1510 @@
+{
+  "title": {
+    "uz": "Imtihon savollari — HTTP, tarmoqlar va Python",
+    "ru": "Экзаменационные вопросы — HTTP, сети и Python",
+    "en": "Exam Questions — HTTP, Networking & Python"
+  },
+  "category": "HTTP, Networks & Python",
+  "total_questions": 27,
+  "languages": [
+    "uz",
+    "ru",
+    "en"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "number": 1,
+      "category": "HTTP, Networks & Python",
+      "is_code": true,
+      "question": {
+        "uz": "`s = 'abcde'` satrining belgilaridan iborat to'plamni (set) qanday e'lon qilish mumkin?",
+        "ru": "Как объявить множество (set), состоящее из символов строки `s = 'abcde'`?",
+        "en": "How do you declare a set consisting of the characters of the string `s = 'abcde'`?"
+      },
+      "correct_option": "C",
+      "explanation": {
+        "uz": "`set(s)` satrni belgilar bo'yicha iteratsiya qilib, takrorlanmas belgilar to'plamini yaratadi: `{'a', 'b', 'c', 'd', 'e'}`. `{s}` esa butun satrni bitta element qilib oladi.",
+        "ru": "`set(s)` перебирает строку посимвольно и создаёт множество уникальных символов: `{'a', 'b', 'c', 'd', 'e'}`. Выражение `{s}` создаст множество из одного элемента — всей строки целиком.",
+        "en": "`set(s)` iterates over the string character by character and creates a set of unique characters: `{'a', 'b', 'c', 'd', 'e'}`. `{s}` would create a set containing the whole string as a single element."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "{s}",
+            "ru": "{s}",
+            "en": "{s}"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "set(s.split())",
+            "ru": "set(s.split())",
+            "en": "set(s.split())"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "set(s)",
+            "ru": "set(s)",
+            "en": "set(s)"
+          },
+          "is_correct": true
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "[s]",
+            "ru": "[s]",
+            "en": "[s]"
+          },
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "number": 2,
+      "category": "HTTP, Networks & Python",
+      "is_code": true,
+      "question": {
+        "uz": "`t = (1, 'a', 12.4)` kolleksiyasining (kortejining) uzunligini qanday topish mumkin?",
+        "ru": "Как узнать длину коллекции (кортежа) `t = (1, 'a', 12.4)`?",
+        "en": "How do you get the length of the collection (tuple) `t = (1, 'a', 12.4)`?"
+      },
+      "correct_option": "B",
+      "explanation": {
+        "uz": "Python'da `len()` funksiyasi har qanday ketma-ketlik yoki kolleksiyadagi (list, tuple, str, dict, set) elementlar sonini qaytaradi. `len(t)` natijasi `3`.",
+        "ru": "В Python встроенная функция `len()` возвращает количество элементов в любой последовательности или коллекции (list, tuple, str, dict, set). Результат `len(t)` равен `3`.",
+        "en": "In Python, the built-in `len()` function returns the number of items in any sequence or collection (list, tuple, str, dict, set). `len(t)` returns `3`."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "t.length()",
+            "ru": "t.length()",
+            "en": "t.length()"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "len(t)",
+            "ru": "len(t)",
+            "en": "len(t)"
+          },
+          "is_correct": true
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "t.size()",
+            "ru": "t.size()",
+            "en": "t.size()"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "count(t)",
+            "ru": "count(t)",
+            "en": "count(t)"
+          },
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "number": 3,
+      "category": "HTTP, Networks & Python",
+      "is_code": true,
+      "question": {
+        "uz": "`x`, `y`, `z` o'zgaruvchilarining qiymatlarini konsolga `\\` ajratuvchisi bilan va oxirida yangi qatorga o'tmasdan qanday chiqarish mumkin?",
+        "ru": "Как вывести в консоль значения переменных `x`, `y`, `z` через разделитель `\\` и без перевода строки в конце?",
+        "en": "How do you print variables `x`, `y`, `z` separated by `\\` without a trailing newline?"
+      },
+      "correct_option": "A",
+      "explanation": {
+        "uz": "`sep='\\\\'` argumenti elementlar orasiga bitta teskari qiya chiziq (`\\`) qo'yadi (escape qilingan), `end=''` esa satr oxiridagi standart `\\n` ni olib tashlaydi.",
+        "ru": "Аргумент `sep='\\\\'` задаёт один символ обратной косой черты (`\\`) как разделитель (с экранированием), а `end=''` убирает стандартный перевод строки `\\n` в конце.",
+        "en": "The `sep='\\\\'` argument sets a single backslash (`\\`) as the separator (escaped), and `end=''` suppresses the default trailing newline `\\n`."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "print(x, y, z, sep='\\\\', end='')",
+            "ru": "print(x, y, z, sep='\\\\', end='')",
+            "en": "print(x, y, z, sep='\\\\', end='')"
+          },
+          "is_correct": true
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "print(x, y, z, sep='\\', end='\\n')",
+            "ru": "print(x, y, z, sep='\\', end='\\n')",
+            "en": "print(x, y, z, sep='\\', end='\\n')"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "print(x, y, z, split='\\\\', end='')",
+            "ru": "print(x, y, z, split='\\\\', end='')",
+            "en": "print(x, y, z, split='\\\\', end='')"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "print(x, y, z, delim='\\\\', stop='')",
+            "ru": "print(x, y, z, delim='\\\\', stop='')",
+            "en": "print(x, y, z, delim='\\\\', stop='')"
+          },
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "number": 4,
+      "category": "HTTP, Networks & Python",
+      "is_code": true,
+      "question": {
+        "uz": "Quyidagi kod bajarilganda ekranga nima chiqadi?\n```python\nmatrix = [[1, 2, 3]] * 3\nmatrix[0][0] = 10\nprint(matrix)\n```",
+        "ru": "Что выведет следующий код?\n```python\nmatrix = [[1, 2, 3]] * 3\nmatrix[0][0] = 10\nprint(matrix)\n```",
+        "en": "What will the following code print?\n```python\nmatrix = [[1, 2, 3]] * 3\nmatrix[0][0] = 10\nprint(matrix)\n```"
+      },
+      "correct_option": "C",
+      "explanation": {
+        "uz": "`[[1, 2, 3]] * 3` uchta mustaqil ro'yxat emas, balki bitta ichki ro'yxatga 3 ta havola yaratadi. Shu sababli `matrix[0][0] = 10` o'zgarishi uchala qatorda ham aks etadi.",
+        "ru": "`[[1, 2, 3]] * 3` создаёт три ссылки на один и тот же вложенный список, а не три независимых копии. Поэтому изменение `matrix[0][0] = 10` отразится во всех трёх строках.",
+        "en": "`[[1, 2, 3]] * 3` creates three references to the exact same inner list, not three independent copies. Therefore changing `matrix[0][0] = 10` mutates all three rows."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "[[10, 2, 3], [1, 2, 3], [1, 2, 3]]",
+            "ru": "[[10, 2, 3], [1, 2, 3], [1, 2, 3]]",
+            "en": "[[10, 2, 3], [1, 2, 3], [1, 2, 3]]"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "[[10, 10, 10], [1, 2, 3], [1, 2, 3]]",
+            "ru": "[[10, 10, 10], [1, 2, 3], [1, 2, 3]]",
+            "en": "[[10, 10, 10], [1, 2, 3], [1, 2, 3]]"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "[[10, 2, 3], [10, 2, 3], [10, 2, 3]]",
+            "ru": "[[10, 2, 3], [10, 2, 3], [10, 2, 3]]",
+            "en": "[[10, 2, 3], [10, 2, 3], [10, 2, 3]]"
+          },
+          "is_correct": true
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "TypeError xatoligi yuz beradi",
+            "ru": "Возникнет ошибка TypeError",
+            "en": "Raises a TypeError"
+          },
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "number": 5,
+      "category": "HTTP, Networks & Python",
+      "is_code": false,
+      "question": {
+        "uz": "Python'da kortej (tuple) elementini o'zgartirish mumkinmi?",
+        "ru": "Можно ли изменить элемент кортежа (tuple) в Python?",
+        "en": "Can you modify an element of a tuple in Python?"
+      },
+      "correct_option": "B",
+      "explanation": {
+        "uz": "Yo'q, kortej (tuple) o'zgarmas (immutable) ma'lumotlar turidir. Elementni qayta tayinlashga urinish `TypeError` xatoligiga olib keladi.",
+        "ru": "Нет, кортеж (tuple) — это неизменяемый (immutable) тип данных. Попытка изменить элемент по индексу вызовет `TypeError`.",
+        "en": "No, a tuple is an immutable data type. Attempting to reassign an element raises a `TypeError`."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Ha, indeks orqali istalgan elementni o'zgartirish mumkin",
+            "ru": "Да, можно изменить любой элемент по индексу",
+            "en": "Yes, any element can be modified by index"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Yo'q, kortej o'zgarmas (immutable) obyekt",
+            "ru": "Нельзя, кортеж — неизменяемый (immutable) объект",
+            "en": "No, a tuple is an immutable object"
+          },
+          "is_correct": true
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Ha, faqat sonli elementlarni o'zgartirish mumkin",
+            "ru": "Да, можно изменять только числовые элементы",
+            "en": "Yes, only numeric elements can be modified"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Ha, `.set()` metodi yordamida",
+            "ru": "Да, с помощью метода `.set()`",
+            "en": "Yes, using the `.set()` method"
+          },
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "number": 6,
+      "category": "HTTP, Networks & Python",
+      "is_code": true,
+      "question": {
+        "uz": "Satr qabul qilib, unga `', please'` qo'shadigan statik metodni (static method) yaratishning to'g'ri usulini tanlang.",
+        "ru": "Выберите корректный способ создания статического метода, который принимает строку и добавляет к ней `', please'`.",
+        "en": "Choose the correct way to define a static method that takes a string and appends `', please'`."
+      },
+      "correct_option": "A",
+      "explanation": {
+        "uz": "Statik metod `@staticmethod` dekoratori bilan e'lon qilinadi va `self` yoki `cls` parametrlarini qabul qilmaydi.",
+        "ru": "Статический метод объявляется с декоратором `@staticmethod` и не принимает параметры `self` или `cls`.",
+        "en": "A static method is decorated with `@staticmethod` and does not take `self` or `cls` as its first parameter."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "`class Courteous: @staticmethod def add_courtesy(message): return message + ', please'`",
+            "ru": "`class Courteous: @staticmethod def add_courtesy(message): return message + ', please'`",
+            "en": "`class Courteous: @staticmethod def add_courtesy(message): return message + ', please'`"
+          },
+          "is_correct": true
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "`class Courteous: @staticmethod def add_courtesy(self, message): return message + ', please'`",
+            "ru": "`class Courteous: @staticmethod def add_courtesy(self, message): return message + ', please'`",
+            "en": "`class Courteous: @staticmethod def add_courtesy(self, message): return message + ', please'`"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "`class Courteous: @static def add_courtesy(message): return message + ', please'`",
+            "ru": "`class Courteous: @static def add_courtesy(message): return message + ', please'`",
+            "en": "`class Courteous: @static def add_courtesy(message): return message + ', please'`"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "`class Courteous: @classmethod def add_courtesy(message): return message + ', please'`",
+            "ru": "`class Courteous: @classmethod def add_courtesy(message): return message + ', please'`",
+            "en": "`class Courteous: @classmethod def add_courtesy(message): return message + ', please'`"
+          },
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "number": 7,
+      "category": "HTTP, Networks & Python",
+      "is_code": false,
+      "question": {
+        "uz": "Python'dagi lambda funksiya (lambda function) nima?",
+        "ru": "Что такое лямбда-функция в Python?",
+        "en": "What is a lambda function in Python?"
+      },
+      "correct_option": "C",
+      "explanation": {
+        "uz": "Lambda funksiya — bu `lambda args: expr` sintaksisi bilan bir qatorda yoziladigan nomsiz (anonim) funksiya.",
+        "ru": "Лямбда-функция — это анонимная (без имени) функция, которая записывается в одну строку с помощью синтаксиса `lambda args: expr`.",
+        "en": "A lambda function is an anonymous (unnamed) single-line function written using the `lambda args: expr` syntax."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Faqat klass ichida ishlaydigan maxsus metod",
+            "ru": "Специальный метод, работающий только внутри класса",
+            "en": "A special method that only works inside a class"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Asinxron so'rovlarni bajaruvchi generator",
+            "ru": "Генератор для выполнения асинхронных запросов",
+            "en": "A generator for executing asynchronous requests"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Bir qatorda yoziladigan nomsiz (anonim) funksiya",
+            "ru": "Анонимная (без имени) функция, записываемая в одну строку",
+            "en": "An anonymous (unnamed) function written in a single line"
+          },
+          "is_correct": true
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Faqat bitta argument qabul qiluvchi rekursiv funksiya",
+            "ru": "Рекурсивная функция, принимающая ровно один аргумент",
+            "en": "A recursive function that takes exactly one argument"
+          },
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "number": 8,
+      "category": "HTTP, Networks & Python",
+      "is_code": true,
+      "question": {
+        "uz": "`print(f'{x:.2f}')` ifodasi qanday natija beradi?",
+        "ru": "Что делает выражение `print(f'{x:.2f}')`?",
+        "en": "What does the expression `print(f'{x:.2f}')` do?"
+      },
+      "correct_option": "B",
+      "explanation": {
+        "uz": "f-string ichidagi `:.2f` format spetsifikatori o'nli sonni nuqtadan keyin aniq 2 ta raqam bilan chiqaradi (masalan, `3.14159` -> `3.14`).",
+        "ru": "Спецификатор формата `:.2f` внутри f-строки выводит число с плавающей точкой ровно с 2 знаками после запятой (например, `3.14159` -> `3.14`).",
+        "en": "The `:.2f` format specifier inside an f-string formats a floating-point number to exactly 2 decimal places (e.g., `3.14159` -> `3.14`)."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "`x` sonini ikkilik (binary) sanoq tizimida chiqaradi",
+            "ru": "Выводит число `x` в двоичной системе счисления",
+            "en": "Prints `x` in binary format"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "`x` sonini nuqtadan keyin 2 ta raqam bilan (floating-point) formatlab chiqaradi",
+            "ru": "Выводит число `x` с 2 знаками после запятой (точкой)",
+            "en": "Prints `x` formatted to 2 decimal places"
+          },
+          "is_correct": true
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "`x` qiymatini 2 ga ko'paytirib chiqaradi",
+            "ru": "Умножает значение `x` на 2 и выводит результат",
+            "en": "Multiplies `x` by 2 and prints the result"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "`x` satrining dastlabki 2 ta belgisini kesib chiqaradi",
+            "ru": "Выводит первые 2 символа строки `x`",
+            "en": "Prints the first 2 characters of string `x`"
+          },
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "number": 9,
+      "category": "HTTP, Networks & Python",
+      "is_code": false,
+      "question": {
+        "uz": "HTTP `POST` metodi nima uchun ishlatiladi?",
+        "ru": "Для чего используется HTTP-метод `POST`?",
+        "en": "What is the HTTP `POST` method used for?"
+      },
+      "correct_option": "A",
+      "explanation": {
+        "uz": "`POST` metodi serverga ma'lumot yuborib, yangi resurs yaratish uchun ishlatiladi (CRUD da Create).",
+        "ru": "Метод `POST` используется для отправки данных на сервер и создания нового ресурса (Create в CRUD).",
+        "en": "The `POST` method is used to submit data to the server and create a new resource (Create in CRUD)."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Serverda yangi resurs yaratish",
+            "ru": "Создаёт новый ресурс на сервере",
+            "en": "Creates a new resource on the server"
+          },
+          "is_correct": true
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Serverdan ma'lumotlarni o'zgartirmasdan o'qish",
+            "ru": "Получает данные с сервера без изменения",
+            "en": "Reads data from the server without modifying it"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Serverdagi resursni o'chirish",
+            "ru": "Удаляет ресурс на сервере",
+            "en": "Deletes a resource on the server"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Mavjud resursni faqat qisman yangilash",
+            "ru": "Частично обновляет существующий ресурс",
+            "en": "Partially updates an existing resource"
+          },
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "number": 10,
+      "category": "HTTP, Networks & Python",
+      "is_code": false,
+      "question": {
+        "uz": "HTTP `GET` metodi nima vazifani bajaradi?",
+        "ru": "Какую задачу выполняет HTTP-метод `GET`?",
+        "en": "What is the purpose of the HTTP `GET` method?"
+      },
+      "correct_option": "C",
+      "explanation": {
+        "uz": "`GET` metodi serverdan ma'lumot olish (o'qish) uchun ishlatiladi va server holatini o'zgartirmasligi kerak (CRUD da Read).",
+        "ru": "Метод `GET` используется для получения (чтения) данных с сервера и не должен изменять его состояние (Read в CRUD).",
+        "en": "The `GET` method is used to retrieve (read) data from the server without modifying its state (Read in CRUD)."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Serverda yangi resurs yaratadi",
+            "ru": "Создаёт новый ресурс на сервере",
+            "en": "Creates a new resource on the server"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Resursni to'liq almashtiradi",
+            "ru": "Полностью заменяет существующий ресурс",
+            "en": "Completely replaces an existing resource"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Serverdan ma'lumotlarni oladi (o'qish)",
+            "ru": "Получает данные с сервера (чтение)",
+            "en": "Retrieves data from the server (read)"
+          },
+          "is_correct": true
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Serverdagi resursni o'chiradi",
+            "ru": "Удаляет ресурс на сервере",
+            "en": "Deletes a resource on the server"
+          },
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "number": 11,
+      "category": "HTTP, Networks & Python",
+      "is_code": false,
+      "question": {
+        "uz": "HTTP `DELETE` metodi nima uchun ishlatiladi?",
+        "ru": "Для чего используется HTTP-метод `DELETE`?",
+        "en": "What is the HTTP `DELETE` method used for?"
+      },
+      "correct_option": "D",
+      "explanation": {
+        "uz": "`DELETE` metodi ko'rsatilgan resursni serverdan o'chirish uchun ishlatiladi (CRUD da Delete).",
+        "ru": "Метод `DELETE` используется для удаления указанного ресурса на сервере (Delete в CRUD).",
+        "en": "The `DELETE` method is used to remove the specified resource from the server (Delete in CRUD)."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Serverdan ma'lumotlarni o'qish",
+            "ru": "Чтение данных с сервера",
+            "en": "Reading data from the server"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Mavjud resursni qisman yangilash",
+            "ru": "Частичное обновление существующего ресурса",
+            "en": "Partially updating an existing resource"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Yangi resurs yaratish",
+            "ru": "Создание нового ресурса",
+            "en": "Creating a new resource"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Serverdagi resursni o'chirish",
+            "ru": "Удаляет ресурс на сервере",
+            "en": "Deletes a resource on the server"
+          },
+          "is_correct": true
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "number": 12,
+      "category": "HTTP, Networks & Python",
+      "is_code": false,
+      "question": {
+        "uz": "HTTP `PUT` metodi nima vazifani bajaradi?",
+        "ru": "Какую задачу выполняет HTTP-метод `PUT`?",
+        "en": "What is the purpose of the HTTP `PUT` method?"
+      },
+      "correct_option": "B",
+      "explanation": {
+        "uz": "`PUT` metodi mavjud resursni so'rov tanasidagi ma'lumotlar bilan to'liq almashtiradi (to'liq yangilash).",
+        "ru": "Метод `PUT` полностью заменяет существующий ресурс данными из тела запроса (полное обновление).",
+        "en": "The `PUT` method completely replaces an existing resource with the data sent in the request body (full update)."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Mavjud resursni faqat qisman yangilaydi",
+            "ru": "Частично обновляет существующий ресурс",
+            "en": "Partially updates an existing resource"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Mavjud resursni to'liq almashtiradi (yangilaydi)",
+            "ru": "Полностью заменяет существующий ресурс",
+            "en": "Completely replaces an existing resource"
+          },
+          "is_correct": true
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Resursni serverdan o'chiradi",
+            "ru": "Удаляет ресурс с сервера",
+            "en": "Deletes a resource from the server"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Faqat resurs sarlavhalarini (headers) qaytaradi",
+            "ru": "Возвращает только заголовки ресурса",
+            "en": "Returns only the resource headers"
+          },
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "number": 13,
+      "category": "HTTP, Networks & Python",
+      "is_code": false,
+      "question": {
+        "uz": "HTTP `PATCH` metodi `PUT` dan nimasi bilan farq qiladi?",
+        "ru": "Чем HTTP-метод `PATCH` отличается от `PUT`?",
+        "en": "How does the HTTP `PATCH` method differ from `PUT`?"
+      },
+      "correct_option": "C",
+      "explanation": {
+        "uz": "`PATCH` mavjud resursning faqat ko'rsatilgan maydonlarini qisman yangilaydi, `PUT` esa resursni to'liq almashtiradi.",
+        "ru": "`PATCH` частично обновляет только переданные поля существующего ресурса, тогда как `PUT` полностью заменяет ресурс.",
+        "en": "`PATCH` partially updates only the specified fields of an existing resource, whereas `PUT` replaces the entire resource."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Resursni o'chirish uchun ishlatiladi",
+            "ru": "Используется для удаления ресурса",
+            "en": "Used to delete a resource"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Ma'lumotlarni serverdan faqat o'qish uchun ishlatiladi",
+            "ru": "Используется только для чтения данных с сервера",
+            "en": "Used only to read data from the server"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Mavjud resursni qisman yangilaydi",
+            "ru": "Частично обновляет существующий ресурс",
+            "en": "Partially updates an existing resource"
+          },
+          "is_correct": true
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Har doim yangi resurs nusxasini yaratadi",
+            "ru": "Всегда создаёт новую копию ресурса",
+            "en": "Always creates a new copy of the resource"
+          },
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "number": 14,
+      "category": "HTTP, Networks & Python",
+      "is_code": false,
+      "question": {
+        "uz": "HTTP `400` status kodi nimani anglatadi?",
+        "ru": "Что означает HTTP статус-код `400`?",
+        "en": "What does HTTP status code `400` mean?"
+      },
+      "correct_option": "A",
+      "explanation": {
+        "uz": "`400 Bad Request` — mijoz noto'g'ri sintaksis yoki yaroqsiz ma'lumot bilan so'rov yuborganini bildiradi.",
+        "ru": "`400 Bad Request` — плохой запрос (ошибка клиента), например неверный синтаксис или некорректные данные.",
+        "en": "`400 Bad Request` indicates a client error due to malformed syntax or invalid request data."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Bad Request — noto'g'ri so'rov (mijoz xatosi)",
+            "ru": "Bad Request — плохой запрос (ошибка клиента)",
+            "en": "Bad Request — malformed request (client error)"
+          },
+          "is_correct": true
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Unauthorized — avtorizatsiyadan o'tmagan",
+            "ru": "Unauthorized — не авторизован",
+            "en": "Unauthorized — authentication required"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Forbidden — kirish taqiqlangan",
+            "ru": "Forbidden — доступ запрещён",
+            "en": "Forbidden — access denied"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Internal Server Error — ichki server xatosi",
+            "ru": "Internal Server Error — ошибка сервера",
+            "en": "Internal Server Error — server error"
+          },
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "number": 15,
+      "category": "HTTP, Networks & Python",
+      "is_code": false,
+      "question": {
+        "uz": "HTTP `401` status kodi nimani anglatadi?",
+        "ru": "Что означает HTTP статус-код `401`?",
+        "en": "What does HTTP status code `401` mean?"
+      },
+      "correct_option": "D",
+      "explanation": {
+        "uz": "`401 Unauthorized` — resursga kirish uchun foydalanuvchi autentifikatsiya (avtorizatsiya) qilinmaganligini bildiradi.",
+        "ru": "`401 Unauthorized` — пользователь не авторизован для доступа к данному ресурсу.",
+        "en": "`401 Unauthorized` indicates that the request lacks valid authentication credentials."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "OK — so'rov muvaffaqiyatli bajarildi",
+            "ru": "OK — запрос успешно выполнен",
+            "en": "OK — request succeeded"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Forbidden — kirish taqiqlangan",
+            "ru": "Forbidden — доступ запрещён",
+            "en": "Forbidden — access denied"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Bad Request — noto'g'ri so'rov",
+            "ru": "Bad Request — плохой запрос",
+            "en": "Bad Request — invalid request"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Unauthorized — avtorizatsiyadan o'tmagan",
+            "ru": "Unauthorized — не авторизован",
+            "en": "Unauthorized — not authenticated"
+          },
+          "is_correct": true
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "number": 16,
+      "category": "HTTP, Networks & Python",
+      "is_code": false,
+      "question": {
+        "uz": "HTTP `403` status kodi nimani anglatadi?",
+        "ru": "Что означает HTTP статус-код `403`?",
+        "en": "What does HTTP status code `403` mean?"
+      },
+      "correct_option": "B",
+      "explanation": {
+        "uz": "`403 Forbidden` — server so'rovni tushungan, ammo foydalanuvchida kerakli huquq yo'qligi sababli kirishni taqiqlagan.",
+        "ru": "`403 Forbidden` — сервер понял запрос, но отказывается его выполнять, так как доступ запрещён.",
+        "en": "`403 Forbidden` means the server understood the request but refuses to authorize it (access denied)."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Unauthorized — avtorizatsiyadan o'tmagan",
+            "ru": "Unauthorized — не авторизован",
+            "en": "Unauthorized — not authenticated"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Forbidden — kirish taqiqlangan",
+            "ru": "Forbidden — доступ запрещён",
+            "en": "Forbidden — access denied"
+          },
+          "is_correct": true
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Multiple Choices — resursning bir nechta varianti",
+            "ru": "Multiple Choices — несколько вариантов ресурса",
+            "en": "Multiple Choices — multiple options for the resource"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Bad Request — noto'g'ri so'rov",
+            "ru": "Bad Request — плохой запрос",
+            "en": "Bad Request — invalid request"
+          },
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "number": 17,
+      "category": "HTTP, Networks & Python",
+      "is_code": false,
+      "question": {
+        "uz": "HTTP `200` status kodi nimani anglatadi?",
+        "ru": "Что означает HTTP статус-код `200`?",
+        "en": "What does HTTP status code `200` mean?"
+      },
+      "correct_option": "C",
+      "explanation": {
+        "uz": "`200 OK` — HTTP so'rovi muvaffaqiyatli bajarilganini bildiruvchi standart javob kodi.",
+        "ru": "`200 OK` — стандартный ответ об успешном выполнении HTTP-запроса.",
+        "en": "`200 OK` is the standard status code indicating that the HTTP request succeeded."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Bad Request — noto'g'ri so'rov",
+            "ru": "Bad Request — плохой запрос",
+            "en": "Bad Request — invalid request"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Multiple Choices — bir nechta variant",
+            "ru": "Multiple Choices — несколько вариантов",
+            "en": "Multiple Choices — multiple options"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "OK — so'rov muvaffaqiyatli bajarildi",
+            "ru": "OK — запрос успешно выполнен",
+            "en": "OK — request succeeded"
+          },
+          "is_correct": true
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Internal Server Error — server xatosi",
+            "ru": "Internal Server Error — ошибка сервера",
+            "en": "Internal Server Error — server error"
+          },
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "number": 18,
+      "category": "HTTP, Networks & Python",
+      "is_code": false,
+      "question": {
+        "uz": "HTTP `300` status kodi nimani anglatadi?",
+        "ru": "Что означает HTTP статус-код `300`?",
+        "en": "What does HTTP status code `300` mean?"
+      },
+      "correct_option": "A",
+      "explanation": {
+        "uz": "`300 Multiple Choices` — so'rovga bir nechta javob varianti mavjudligini va mijoz ulardan birini tanlashi kerakligini bildiradi.",
+        "ru": "`300 Multiple Choices` — у ресурса есть несколько вариантов ответа, из которых клиент должен выбрать один.",
+        "en": "`300 Multiple Choices` indicates that the request has more than one possible response and the client should choose one."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Multiple Choices — resursning bir nechta varianti",
+            "ru": "Multiple Choices — несколько вариантов ресурса",
+            "en": "Multiple Choices — multiple options for the resource"
+          },
+          "is_correct": true
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Forbidden — kirish taqiqlangan",
+            "ru": "Forbidden — доступ запрещён",
+            "en": "Forbidden — access denied"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "OK — so'rov muvaffaqiyatli bajarildi",
+            "ru": "OK — запрос успешно выполнен",
+            "en": "OK — request succeeded"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Unauthorized — avtorizatsiyadan o'tmagan",
+            "ru": "Unauthorized — не авторизован",
+            "en": "Unauthorized — not authenticated"
+          },
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "number": 19,
+      "category": "HTTP, Networks & Python",
+      "is_code": false,
+      "question": {
+        "uz": "HTTP `500` status kodi nimani anglatadi?",
+        "ru": "Что означает HTTP статус-код `500`?",
+        "en": "What does HTTP status code `500` mean?"
+      },
+      "correct_option": "C",
+      "explanation": {
+        "uz": "`500 Internal Server Error` — server so'rovni qayta ishlashda kutilmagan ichki xatolik yuz berganini bildiradi.",
+        "ru": "`500 Internal Server Error` — внутренняя ошибка сервера при обработке запроса.",
+        "en": "`500 Internal Server Error` indicates an unexpected condition encountered by the server while handling the request."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Bad Request — mijoz xatosi",
+            "ru": "Bad Request — ошибка клиента",
+            "en": "Bad Request — client error"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Multiple Choices — bir nechta variant",
+            "ru": "Multiple Choices — несколько вариантов",
+            "en": "Multiple Choices — multiple options"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Internal Server Error — ichki server xatosi",
+            "ru": "Internal Server Error — ошибка сервера",
+            "en": "Internal Server Error — internal server error"
+          },
+          "is_correct": true
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Forbidden — kirish taqiqlangan",
+            "ru": "Forbidden — доступ запрещён",
+            "en": "Forbidden — access denied"
+          },
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "number": 20,
+      "category": "HTTP, Networks & Python",
+      "is_code": true,
+      "question": {
+        "uz": "`my_list = [10, 20, 30]` ro'yxatining oxirgi elementini (`30`) qanday olish mumkin?",
+        "ru": "Как получить последний элемент списка `my_list = [10, 20, 30]`?",
+        "en": "How do you get the last element of the list `my_list = [10, 20, 30]`?"
+      },
+      "correct_option": "B",
+      "explanation": {
+        "uz": "Python'da manfiy indeks `-1` har doim ro'yxat yoki ketma-ketlikning oxirgi elementiga murojaat qiladi: `my_list[-1]` -> `30`.",
+        "ru": "В Python отрицательный индекс `-1` всегда указывает на последний элемент последовательности: `my_list[-1]` вернёт `30`.",
+        "en": "In Python, the negative index `-1` always accesses the last element of a sequence: `my_list[-1]` returns `30`."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "my_list[last]",
+            "ru": "my_list[last]",
+            "en": "my_list[last]"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "my_list[-1]",
+            "ru": "my_list[-1]",
+            "en": "my_list[-1]"
+          },
+          "is_correct": true
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "my_list.end()",
+            "ru": "my_list.end()",
+            "en": "my_list.end()"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "my_list[0]",
+            "ru": "my_list[0]",
+            "en": "my_list[0]"
+          },
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "number": 21,
+      "category": "HTTP, Networks & Python",
+      "type": "checkbox",
+      "is_code": false,
+      "question": {
+        "uz": "Python'da qaysi instruksiyalar harakatlarni ketma-ket takrorlash (sikl) uchun ishlatiladi? (Barcha to'g'ri javoblarni tanlang)",
+        "ru": "Какие инструкции обозначают повторение действий последовательно (циклы) в Python? (Выберите все верные варианты)",
+        "en": "Which statements represent sequential repetition (loops) in Python? (Select all that apply)"
+      },
+      "explanation": {
+        "uz": "Python'da sikllar uchun `for` va `while` instruksiyalari ishlatiladi. `if`, `else` va `match` esa shartli tarmoqlanish operatorlaridir.",
+        "ru": "Для циклов в Python используются инструкции `for` и `while`. `if`, `else` и `match` относятся к условным конструкциям.",
+        "en": "`for` and `while` are loop statements in Python. `if`, `else`, and `match` are conditional branching statements."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "match",
+            "ru": "match",
+            "en": "match"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "for",
+            "ru": "for",
+            "en": "for"
+          },
+          "is_correct": true
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "while",
+            "ru": "while",
+            "en": "while"
+          },
+          "is_correct": true
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "if",
+            "ru": "if",
+            "en": "if"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "E",
+          "text": {
+            "uz": "else",
+            "ru": "else",
+            "en": "else"
+          },
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "number": 22,
+      "category": "HTTP, Networks & Python",
+      "is_code": true,
+      "question": {
+        "uz": "Quyidagi dekoratorda `*args` va `**kwargs` qanday rol o'ynaydi?\n```python\ndef log(f):\n    def wrapper(*args, **kwargs):\n        print('calling a function')\n        return f(*args, **kwargs)\n    return wrapper\n\n@log\ndef sum(a, b):\n    return a + b\n```",
+        "ru": "Какую роль играют `*args` и `**kwargs` при создании декоратора в приведённом ниже коде?\n```python\ndef log(f):\n    def wrapper(*args, **kwargs):\n        print('calling a function')\n        return f(*args, **kwargs)\n    return wrapper\n\n@log\ndef sum(a, b):\n    return a + b\n```",
+        "en": "What role do `*args` and `**kwargs` play in the decorator shown below?\n```python\ndef log(f):\n    def wrapper(*args, **kwargs):\n        print('calling a function')\n        return f(*args, **kwargs)\n    return wrapper\n\n@log\ndef sum(a, b):\n    return a + b\n```"
+      },
+      "correct_option": "C",
+      "explanation": {
+        "uz": "`*args` istalgan sondagi pozitsion argumentlarni, `**kwargs` esa istalgan sondagi nomlangan (keyword) argumentlarni qabul qiladi. Bu dekoratorni har qanday funksiyaga nisbatan universal qiladi.",
+        "ru": "`*args` принимает любое количество позиционных аргументов, а `**kwargs` — любое количество именованных. Это делает декоратор универсальным для любых функций.",
+        "en": "`*args` accepts any number of positional arguments and `**kwargs` accepts any number of keyword arguments, making the decorator universal for any function signature."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Dekoratorni faqat ikkita argument qabul qiluvchi funksiyalar bilan cheklaydi",
+            "ru": "Ограничивает декоратор функциями ровно с двумя аргументами",
+            "en": "Restricts the decorator to functions with exactly two arguments"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Funksiyaning barcha argumentlarini avtomatik ravishda global o'zgaruvchilarga aylantiradi",
+            "ru": "Автоматически превращает все аргументы функции в глобальные переменные",
+            "en": "Automatically turns all function arguments into global variables"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Istalgan sondagi pozitsion (`*args`) va nomlangan (`**kwargs`) argumentlarni qabul qilib, dekoratorni universal qiladi",
+            "ru": "Позволяют декоратору быть универсальным, принимая любое количество позиционных (`*args`) и именованных (`**kwargs`) аргументов",
+            "en": "Make the decorator universal by accepting any number of positional (`*args`) and keyword (`**kwargs`) arguments"
+          },
+          "is_correct": true
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Funksiya qaytargan natijani kortej (tuple) va lug'at (dict) ga ajratadi",
+            "ru": "Разбивают возвращаемое значение функции на кортеж и словарь",
+            "en": "Split the return value of the function into a tuple and a dictionary"
+          },
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "number": 23,
+      "category": "HTTP, Networks & Python",
+      "is_code": false,
+      "question": {
+        "uz": "Python'da dekorator (Decorator) nima?",
+        "ru": "Что такое декоратор (Decorator) в Python?",
+        "en": "What is a Decorator in Python?"
+      },
+      "correct_option": "B",
+      "explanation": {
+        "uz": "Dekorator — bu boshqa funksiya yoki metodni o'rab, uning asl kodini o'zgartirmasdan xulq-atvorini kengaytiradigan yoki o'zgartiradigan funksiya (`@decorator`).",
+        "ru": "Декоратор — это функция, которая оборачивает другую функцию или метод и может изменять её поведение. Синтаксис: `@decorator` перед определением функции.",
+        "en": "A decorator is a function that wraps another function or method to modify or extend its behavior without changing its source code (`@decorator`)."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "O'zgaruvchilarga faqat tur (type) e'lon qilish uchun ishlatiladigan modul",
+            "ru": "Модуль для объявления типов переменных",
+            "en": "A module used solely for declaring variable types"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Boshqa funksiya yoki metodni o'rab, uning xulq-atvorini o'zgartiradigan funksiya (`@decorator`)",
+            "ru": "Функция, которая оборачивает другую функцию или метод и может изменять её поведение (`@decorator`)",
+            "en": "A function that wraps another function or method and can modify its behavior (`@decorator`)"
+          },
+          "is_correct": true
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Ro'yxatdagi elementlarni saralash uchun o'rnatilgan operator",
+            "ru": "Встроенный оператор для сортировки элементов списка",
+            "en": "A built-in operator for sorting list elements"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Xotiradan foydalanishni o'chirib qo'yadigan kalit so'z",
+            "ru": "Ключевое слово для отключения выделения памяти",
+            "en": "A keyword that disables memory allocation"
+          },
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "number": 24,
+      "category": "HTTP, Networks & Python",
+      "is_code": false,
+      "question": {
+        "uz": "Lambda (anonim) funksiyalar Python'da eng ko'p qayerda qo'llaniladi?",
+        "ru": "Где в Python чаще всего используются lambda (анонимные) функции?",
+        "en": "Where are lambda (anonymous) functions most commonly used in Python?"
+      },
+      "correct_option": "A",
+      "explanation": {
+        "uz": "Bir qatorli anonim lambda funksiyalar odatda `map`, `filter`, `sorted` kabi funksiyalar ichida qisqa operatsiyalar uchun ishlatiladi.",
+        "ru": "Однострочные анонимные функции lambda часто используются для коротких операций внутри `map`, `filter`, `sorted`.",
+        "en": "One-line anonymous lambda functions are commonly used for short operations inside `map`, `filter`, and `sorted`."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "`map`, `filter`, `sorted` ichida qisqa bir qatorli operatsiyalar uchun",
+            "ru": "Для коротких однострочных операций внутри `map`, `filter`, `sorted`",
+            "en": "For short one-line operations inside `map`, `filter`, `sorted`"
+          },
+          "is_correct": true
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Yirik ko'p qatorli klasslar va modullarni yozish uchun",
+            "ru": "Для написания крупных многострочных классов и модулей",
+            "en": "For writing large multi-line classes and modules"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Faqat ma'lumotlar bazasi migratsiyalarini yaratish uchun",
+            "ru": "Только для создания миграций базы данных",
+            "en": "Only for creating database migrations"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "HTTP serverini ishga tushirish uchun",
+            "ru": "Для запуска HTTP-сервера",
+            "en": "For starting an HTTP server"
+          },
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "number": 25,
+      "category": "HTTP, Networks & Python",
+      "is_code": false,
+      "question": {
+        "uz": "Python'da klass (Class) nima?",
+        "ru": "Что такое класс (Class) в Python?",
+        "en": "What is a Class in Python?"
+      },
+      "correct_option": "D",
+      "explanation": {
+        "uz": "Klass — bu atribut va metodlarga ega obyektlarni yaratish uchun shablon bo'lib, kodni OOP (obyektga yo'naltirilgan dasturlash) uslubida tashkil etishga xizmat qiladi.",
+        "ru": "Класс — это шаблон для создания объектов с атрибутами и методами, используемый для организации кода в стиле ООП.",
+        "en": "A class is a blueprint/template for creating objects with attributes and methods, used to organize code in an OOP style."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Faqat matnli fayllarni o'qish uchun o'rnatilgan funksiya",
+            "ru": "Встроенная функция для чтения текстовых файлов",
+            "en": "A built-in function for reading text files"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Faqat o'zgarmas sonlar ro'yxati",
+            "ru": "Неизменяемый список чисел",
+            "en": "An immutable list of numbers"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Terminalda skript ishga tushirish buyrug'i",
+            "ru": "Команда запуска скрипта в терминале",
+            "en": "A command to run a script in the terminal"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "OOP uslubida atribut va metodlarga ega obyektlar yaratish uchun shablon",
+            "ru": "Шаблон для создания объектов с атрибутами и методами в стиле ООП",
+            "en": "A template for creating objects with attributes and methods in OOP style"
+          },
+          "is_correct": true
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "number": 26,
+      "category": "HTTP, Networks & Python",
+      "is_code": false,
+      "question": {
+        "uz": "Python'da `@staticmethod` (statik metod) ning asosiy xususiyati qaysi?",
+        "ru": "В чём основная особенность `staticmethod` (статического метода) в Python?",
+        "en": "What is the main characteristic of a `staticmethod` in Python?"
+      },
+      "correct_option": "C",
+      "explanation": {
+        "uz": "Statik metod klass ichida joylashadi, lekin na obyektga (`self`), na klassga (`cls`) bog'liq bo'ladi. Uni to'g'ridan-to'g'ri `Class.method()` ko'rinishida chaqirish mumkin.",
+        "ru": "Статический метод находится внутри класса, но не зависит от экземпляра (`self`) и класса (`cls`). Вызывается через класс: `Class.method()`.",
+        "en": "A static method lives inside a class but does not depend on the instance (`self`) or the class (`cls`). It can be called via `Class.method()`."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Har doim birinchi argument sifatida `self` ni talab qiladi",
+            "ru": "Всегда требует `self` в качестве первого аргумента",
+            "en": "Always requires `self` as its first argument"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Faqat obyekt o'chirilganda avtomatik chaqiriladi",
+            "ru": "Автоматически вызывается только при удалении объекта",
+            "en": "Is called automatically only when an object is deleted"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Na `self`, na `cls` ga bog'liq emas va `Class.method()` orqali chaqirilishi mumkin",
+            "ru": "Не зависит от экземпляра (`self`) и класса (`cls`), вызывается через `Class.method()`",
+            "en": "Does not depend on `self` or `cls` and can be called via `Class.method()`"
+          },
+          "is_correct": true
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Faqat klassning xususiy (private) maydonlarini o'zgartira oladi",
+            "ru": "Может изменять только приватные поля класса",
+            "en": "Can only modify private class fields"
+          },
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "number": 27,
+      "category": "HTTP, Networks & Python",
+      "is_code": false,
+      "question": {
+        "uz": "CPython'da `GIL` (Global Interpreter Lock) nima?",
+        "ru": "Что такое `GIL` (Global Interpreter Lock) в CPython?",
+        "en": "What is the `GIL` (Global Interpreter Lock) in CPython?"
+      },
+      "correct_option": "B",
+      "explanation": {
+        "uz": "GIL — CPython interpretatorining global blokirovkasi bo'lib, xotira xavfsizligi (race condition oldini olish) uchun bir vaqtda faqat bitta oqim (thread) Python baytkodini bajarishiga ruxsat beradi. CPU-bound vazifalarda tezlashish bermaydi, lekin I/O-bound (tarmoq, fayllar) uchun foydali.",
+        "ru": "GIL — глобальная блокировка интерпретатора в CPython. Она позволяет только одному потоку выполнять байткод Python в любой момент времени для безопасности работы с памятью. Не даёт прироста в CPU-bound задачах, но полезна для I/O-bound (сеть, файлы).",
+        "en": "The GIL is a global lock in CPython that allows only one thread to execute Python bytecode at a time for thread-safe memory management. It limits CPU-bound multithreading performance, though it remains useful for I/O-bound tasks (network, files)."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Python'da tarmoq so'rovlarini shifrlovchi SSL kutubxonasi",
+            "ru": "Библиотека SSL для шифрования сетевых запросов в Python",
+            "en": "An SSL library for encrypting network requests in Python"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Bir vaqtning o'zida faqat bitta oqimga Python baytkodini bajarishga ruxsat beruvchi global blokirovka (CPU-bound uchun cheklov, I/O-bound uchun foydali)",
+            "ru": "Глобальная блокировка, позволяющая только одному потоку выполнять байткод Python одновременно (ограничение для CPU-bound, полезна для I/O-bound)",
+            "en": "A global lock allowing only one thread to execute Python bytecode at a time (limits CPU-bound, useful for I/O-bound)"
+          },
+          "is_correct": true
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Barcha oqimlarga CPU yadrolarida bir vaqtda Python baytkodini parallel bajarishga imkon beruvchi mexanizm",
+            "ru": "Механизм, позволяющий всем потокам параллельно выполнять байткод Python на разных ядрах CPU",
+            "en": "A mechanism allowing all threads to execute Python bytecode in parallel across CPU cores"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Ma'lumotlar bazasidagi tranzaksiyalarni boshqarish tizimi",
+            "ru": "Система управления транзакциями в базе данных",
+            "en": "A database transaction management system"
+          },
+          "is_correct": false
+        }
+      ]
+    }
+  ]
+}
