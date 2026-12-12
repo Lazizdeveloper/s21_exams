@@ -36,17 +36,17 @@ export const translations = {
       http_js: {
         title: "HTTP, Tarmoqlar & JavaScript",
         desc: "HTTP metodlari, tarmoq protokollari, ES6+ va zamonaviy JavaScript",
-        badge: "23 ta savol (3 tilda)",
+        badge: "27 ta savol (3 tilda)",
       },
       http_java: {
         title: "HTTP, Tarmoqlar & Java",
         desc: "HTTP metodlari, tarmoq protokollari, Core Java, OOP va Collections",
-        badge: "30 ta savol (3 tilda)",
+        badge: "34 ta savol (3 tilda)",
       },
       http_python: {
         title: "HTTP, Tarmoqlar & Python",
         desc: "HTTP metodlari, status kodlar, Python asoslari, dekoratorlar, OOP va GIL",
-        badge: "27 ta savol (3 tilda)",
+        badge: "37 ta savol (3 tilda)",
       },
     },
     actions: {
@@ -174,17 +174,17 @@ export const translations = {
       http_js: {
         title: "HTTP, Сети и JavaScript",
         desc: "Методы HTTP, сетевые протоколы, ES6+ и современный JS",
-        badge: "23 вопроса (на 3 языках)",
+        badge: "27 вопросов (на 3 языках)",
       },
       http_java: {
         title: "HTTP, Сети и Java",
         desc: "Методы HTTP, сетевые протоколы, Core Java, ООП и Collections",
-        badge: "30 вопросов (на 3 языках)",
+        badge: "34 вопроса (на 3 языках)",
       },
       http_python: {
         title: "HTTP, Сети и Python",
         desc: "Методы HTTP, статус-коды, основы Python, декораторы, ООП и GIL",
-        badge: "27 вопросов (на 3 языках)",
+        badge: "37 вопросов (на 3 языках)",
       },
     },
     actions: {
@@ -312,17 +312,17 @@ export const translations = {
       http_js: {
         title: "HTTP, Networking & JavaScript",
         desc: "HTTP methods, network protocols, ES6+, and modern JavaScript",
-        badge: "23 questions (in 3 languages)",
+        badge: "27 questions (in 3 languages)",
       },
       http_java: {
         title: "HTTP, Networking & Java",
         desc: "HTTP methods, network protocols, Core Java, OOP, and Collections",
-        badge: "30 questions (in 3 languages)",
+        badge: "34 questions (in 3 languages)",
       },
       http_python: {
         title: "HTTP, Networking & Python",
         desc: "HTTP methods, status codes, Python fundamentals, decorators, OOP, and GIL",
-        badge: "27 questions (in 3 languages)",
+        badge: "37 questions (in 3 languages)",
       },
     },
     actions: {

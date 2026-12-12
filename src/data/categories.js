@@ -47,8 +47,8 @@ export const CATEGORIES = [
     icon: 'Globe',
     color: 'from-amber-500 to-orange-600',
     totalQuestions: httpJsData.questions.length,
-    practiceQuestionCount: 23,
-    examQuestionCount: 23,
+    practiceQuestionCount: httpJsData.questions.length,
+    examQuestionCount: httpJsData.questions.length,
     examDurationMinutes: 60,
     passingScorePercent: 50, // JS/Networking requires 50% to pass
     isMultilingual: true,
@@ -73,8 +73,8 @@ export const CATEGORIES = [
     icon: 'Code2',
     color: 'from-sky-500 to-yellow-500',
     totalQuestions: httpPythonData.questions.length,
-    practiceQuestionCount: httpPythonData.questions.length,
-    examQuestionCount: httpPythonData.questions.length,
+    practiceQuestionCount: 30,
+    examQuestionCount: 30,
     examDurationMinutes: 60,
     passingScorePercent: 50, // Python/Networking requires 50% to pass
     isMultilingual: true,

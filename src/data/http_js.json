@@ -5,7 +5,7 @@
     "en": "Exam Questions — HTTP, Networking & JavaScript"
   },
   "category": "HTTP, Networks & JavaScript",
-  "total_questions": 23,
+  "total_questions": 27,
   "languages": [
     "uz",
     "ru",
@@ -1157,6 +1157,226 @@
             "uz": "class Counter {\nvar #increment() {\nthis.count++;\n}\n}",
             "ru": "class Counter {\nvar #increment() {\nthis.count++;\n}\n}",
             "en": "class Counter {\nvar #increment() {\nthis.count++;\n}\n}"
+          },
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "number": 24,
+      "category": "HTTP, Networks & JS",
+      "is_code": false,
+      "question": {
+        "uz": "HTTP `PATCH` metodi `PUT` dan nimasi bilan farq qiladi?",
+        "ru": "Чем HTTP-метод `PATCH` отличается от `PUT`?",
+        "en": "How does the HTTP `PATCH` method differ from `PUT`?"
+      },
+      "correct_option": "C",
+      "explanation": {
+        "uz": "`PATCH` mavjud resursning faqat ko'rsatilgan maydonlarini qisman yangilaydi, `PUT` esa resursni to'liq almashtiradi.",
+        "ru": "`PATCH` частично обновляет только переданные поля существующего ресурса, тогда как `PUT` полностью заменяет ресурс.",
+        "en": "`PATCH` partially updates only the specified fields of an existing resource, whereas `PUT` replaces the entire resource."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Resursni o'chirish uchun ishlatiladi",
+            "ru": "Используется для удаления ресурса",
+            "en": "Used to delete a resource"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Ma'lumotlarni serverdan faqat o'qish uchun ishlatiladi",
+            "ru": "Используется только для чтения данных с сервера",
+            "en": "Used only to read data from the server"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Mavjud resursni qisman yangilaydi",
+            "ru": "Частично обновляет существующий ресурс",
+            "en": "Partially updates an existing resource"
+          },
+          "is_correct": true
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Har doim yangi resurs nusxasini yaratadi",
+            "ru": "Всегда создаёт новую копию ресурса",
+            "en": "Always creates a new copy of the resource"
+          },
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "number": 25,
+      "category": "HTTP, Networks & JS",
+      "is_code": false,
+      "question": {
+        "uz": "HTTP `400` status kodi nimani anglatadi?",
+        "ru": "Что означает HTTP статус-код `400`?",
+        "en": "What does HTTP status code `400` mean?"
+      },
+      "correct_option": "A",
+      "explanation": {
+        "uz": "`400 Bad Request` — mijoz noto'g'ri sintaksis yoki yaroqsiz ma'lumot bilan so'rov yuborganini bildiradi.",
+        "ru": "`400 Bad Request` — плохой запрос (ошибка клиента), например неверный синтаксис или некорректные данные.",
+        "en": "`400 Bad Request` indicates a client error due to malformed syntax or invalid request data."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Bad Request — noto'g'ri so'rov (mijoz xatosi)",
+            "ru": "Bad Request — плохой запрос (ошибка клиента)",
+            "en": "Bad Request — malformed request (client error)"
+          },
+          "is_correct": true
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Unauthorized — avtorizatsiyadan o'tmagan",
+            "ru": "Unauthorized — не авторизован",
+            "en": "Unauthorized — authentication required"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Forbidden — kirish taqiqlangan",
+            "ru": "Forbidden — доступ запрещён",
+            "en": "Forbidden — access denied"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Internal Server Error — ichki server xatosi",
+            "ru": "Internal Server Error — ошибка сервера",
+            "en": "Internal Server Error — server error"
+          },
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "number": 26,
+      "category": "HTTP, Networks & JS",
+      "is_code": false,
+      "question": {
+        "uz": "HTTP `200` status kodi nimani anglatadi?",
+        "ru": "Что означает HTTP статус-код `200`?",
+        "en": "What does HTTP status code `200` mean?"
+      },
+      "correct_option": "C",
+      "explanation": {
+        "uz": "`200 OK` — HTTP so'rovi muvaffaqiyatli bajarilganini bildiruvchi standart javob kodi.",
+        "ru": "`200 OK` — стандартный ответ об успешном выполнении HTTP-запроса.",
+        "en": "`200 OK` is the standard status code indicating that the HTTP request succeeded."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Bad Request — noto'g'ri so'rov",
+            "ru": "Bad Request — плохой запрос",
+            "en": "Bad Request — invalid request"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Multiple Choices — bir nechta variant",
+            "ru": "Multiple Choices — несколько вариантов",
+            "en": "Multiple Choices — multiple options"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "OK — so'rov muvaffaqiyatli bajarildi",
+            "ru": "OK — запрос успешно выполнен",
+            "en": "OK — request succeeded"
+          },
+          "is_correct": true
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Internal Server Error — server xatosi",
+            "ru": "Internal Server Error — ошибка сервера",
+            "en": "Internal Server Error — server error"
+          },
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "number": 27,
+      "category": "HTTP, Networks & JS",
+      "is_code": false,
+      "question": {
+        "uz": "HTTP `300` status kodi nimani anglatadi?",
+        "ru": "Что означает HTTP статус-код `300`?",
+        "en": "What does HTTP status code `300` mean?"
+      },
+      "correct_option": "A",
+      "explanation": {
+        "uz": "`300 Multiple Choices` — so'rovga bir nechta javob varianti mavjudligini va mijoz ulardan birini tanlashi kerakligini bildiradi.",
+        "ru": "`300 Multiple Choices` — у ресурса есть несколько вариантов ответа, из которых клиент должен выбрать один.",
+        "en": "`300 Multiple Choices` indicates that the request has more than one possible response and the client should choose one."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Multiple Choices — resursning bir nechta varianti",
+            "ru": "Multiple Choices — несколько вариантов ресурса",
+            "en": "Multiple Choices — multiple options for the resource"
+          },
+          "is_correct": true
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Forbidden — kirish taqiqlangan",
+            "ru": "Forbidden — доступ запрещён",
+            "en": "Forbidden — access denied"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "OK — so'rov muvaffaqiyatli bajarildi",
+            "ru": "OK — запрос успешно выполнен",
+            "en": "OK — request succeeded"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Unauthorized — avtorizatsiyadan o'tmagan",
+            "ru": "Unauthorized — не авторизован",
+            "en": "Unauthorized — not authenticated"
           },
           "is_correct": false
         }

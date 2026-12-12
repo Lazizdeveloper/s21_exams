@@ -5,7 +5,7 @@
     "en": "Exam Questions — HTTP, Networking & Python"
   },
   "category": "HTTP, Networks & Python",
-  "total_questions": 27,
+  "total_questions": 37,
   "languages": [
     "uz",
     "ru",
@@ -1505,6 +1505,526 @@
           "is_correct": false
         }
       ]
+    },
+    {
+      "id": 28,
+      "number": 28,
+      "category": "HTTP, Networks & Python",
+      "is_code": false,
+      "question": {
+        "uz": "HTTP ning to‘g‘ri ta’rifini tanlang.",
+        "ru": "Выбери верное определение HTTP.",
+        "en": "Choose the correct definition of HTTP."
+      },
+      "correct_option": "C",
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "HTTP — ikki tugun orasida ishonchli aloqa o‘rnatadigan transport darajasidagi protokol.",
+            "ru": "HTTP — это транспортный протокол, устанавливающий надёжное соединение между двумя узлами.",
+            "en": "HTTP is a transport-layer protocol that establishes a reliable connection between two hosts."
+          },
+          "is_correct": false
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "HTTP — internetdagi qurilmalar orasida paketlarni marshrutlash uchun tarmoq darajasidagi protokol.",
+            "ru": "HTTP — это протокол сетевого уровня для маршрутизации пакетов между устройствами в интернете.",
+            "en": "HTTP is a network-layer protocol for routing packets between devices on the Internet."
+          },
+          "is_correct": false
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "HTTP (HyperText Transfer Protocol) — mijoz va server o‘rtasida gipermatn (veb) hujjatlarini uzatish uchun ilova darajasidagi protokol.",
+            "ru": "HTTP (HyperText Transfer Protocol) — это протокол прикладного уровня для передачи гипертекстовых (веб-) документов между клиентом и сервером.",
+            "en": "HTTP (HyperText Transfer Protocol) is an application-layer protocol for transmitting hypertext (web) documents between a client and a server."
+          },
+          "is_correct": true
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "HTTP — tizimlar orasida tuzilgan obyektlarni almashish uchun ma’lumotlarni saqlash formati.",
+            "ru": "HTTP — это формат хранения данных для обмена структурированными объектами между системами.",
+            "en": "HTTP is a data storage format for exchanging structured objects between systems."
+          },
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "number": 29,
+      "category": "HTTP, Networks & Python",
+      "is_code": false,
+      "question": {
+        "uz": "404 kodi qanday javob kodi turiga kiradi?",
+        "ru": "Каким типом кода ответа является код 404?",
+        "en": "What type of response code is 404?"
+      },
+      "correct_option": "C",
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Server so‘rovni to‘g‘ri bajara olmaganini bildiruvchi server xatosi kodi (5xx).",
+            "ru": "Код серверной ошибки (5xx), указывающий на невозможность сервера выполнить корректный запрос.",
+            "en": "A Server Error status code (5xx), indicating the server failed to fulfill a valid request."
+          },
+          "is_correct": false
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Resurs butunlay boshqa manzilga ko‘chirilganini bildiruvchi yo‘naltirish kodi (3xx).",
+            "ru": "Код перенаправления (3xx), указывающий на то, что ресурс был перемещён навсегда.",
+            "en": "A Redirection status code (3xx), indicating the resource has moved permanently."
+          },
+          "is_correct": false
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "So‘ralgan resurs serverda topilmaganini bildiruvchi mijoz xatosi kodi (4xx).",
+            "ru": "Код клиентской ошибки (4xx), означающий, что запрашиваемый ресурс не найден на сервере.",
+            "en": "A Client Error status code (4xx), meaning the requested resource was not found on the server."
+          },
+          "is_correct": true
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "So‘rov qabul qilingani, lekin tarkib qaytarilmaganini bildiruvchi muvaffaqiyat kodi (2xx).",
+            "ru": "Код успеха (2xx), означающий, что запрос принят, но содержимое не возвращается.",
+            "en": "A Success status code (2xx), indicating the request was accepted but no content is returned."
+          },
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "number": 30,
+      "category": "HTTP, Networks & Python",
+      "is_code": false,
+      "question": {
+        "uz": "Veb-standartlarni kim ishlab chiqadi?",
+        "ru": "Кто разрабатывает веб-стандарты?",
+        "en": "Who develops web standards?"
+      },
+      "correct_option": "C",
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Veb-standartlar faqat alohida brauzer ishlab chiqaruvchilari (masalan, Google va Microsoft) tomonidan, hech qanday birgalikdagi tashkilotsiz ishlab chiqiladi.",
+            "ru": "Веб-стандарты разрабатываются исключительно отдельными производителями браузеров (например, Google и Microsoft) без какой-либо совместной организации.",
+            "en": "Web standards are developed exclusively by individual browser vendors like Google and Microsoft, without any joint organization."
+          },
+          "is_correct": false
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Veb-standartlarni domen nomlarini ro‘yxatga olish bilan shug‘ullanadigan ICANN tashkiloti ishlab chiqadi.",
+            "ru": "Веб-стандарты разрабатываются ICANN — организацией, отвечающей за регистрацию доменных имён.",
+            "en": "Web standards are developed by ICANN, the organization responsible for domain name registration."
+          },
+          "is_correct": false
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Veb-standartlarni HTML, CSS va boshqa veb-texnologiyalar spetsifikatsiyalarini yaratadigan va nashr etadigan W3C (World Wide Web Consortium) va WHATWG kabi tashkilotlar ishlab chiqadi.",
+            "ru": "Веб-стандарты разрабатываются такими организациями, как W3C (World Wide Web Consortium) и WHATWG, которые создают и публикуют спецификации HTML, CSS и других веб-технологий.",
+            "en": "Web standards are developed by organizations such as the W3C (World Wide Web Consortium) and WHATWG, which create and publish specifications for HTML, CSS and other web technologies."
+          },
+          "is_correct": true
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Veb-standartlarni faqat elektrotexnika va elektronika standartlari bilan shug‘ullanadigan IEEE tashkiloti ishlab chiqadi.",
+            "ru": "Веб-стандарты разрабатываются исключительно IEEE — организацией, отвечающей за стандарты в области электротехники и электроники.",
+            "en": "Web standards are developed solely by IEEE, the organization responsible for electrical and electronics engineering standards."
+          },
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "number": 31,
+      "category": "HTTP, Networks & Python",
+      "is_code": false,
+      "question": {
+        "uz": "IP-manzil nima?",
+        "ru": "Что из себя представляет IP-адрес?",
+        "en": "What is an IP address?"
+      },
+      "correct_option": "B",
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "IP-manzil — veb-saytni aniqlash uchun ishlatiladigan, o‘qishga qulay domen nomi.",
+            "ru": "IP-адрес — это доменное имя в удобочитаемом виде, используемое для идентификации веб-сайта.",
+            "en": "An IP address is a human-readable domain name used to identify a website."
+          },
+          "is_correct": false
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "IP-manzil — IP protokolidan foydalanadigan tarmoqqa ulangan har bir qurilmaga beriladigan, tugun va uning tarmoqdagi joylashuvini aniqlaydigan noyob raqamli belgi.",
+            "ru": "IP-адрес — это уникальная числовая метка, присваиваемая каждому устройству, подключённому к сети, использующей протокол IP для связи, идентифицирующая узел и его местоположение в сети.",
+            "en": "An IP address is a unique numerical label assigned to each device connected to a network that uses the Internet Protocol for communication, identifying the host and its location on the network."
+          },
+          "is_correct": true
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "IP-manzil — ishlab chiqaruvchi tomonidan tarmoq kartasiga yozilgan noyob apparat identifikatori.",
+            "ru": "IP-адрес — это уникальный аппаратный идентификатор, записанный производителем в сетевую карту.",
+            "en": "An IP address is a unique hardware identifier burned into a network card by its manufacturer."
+          },
+          "is_correct": false
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "IP-manzil — qurilmadagi muayyan ilovani aniqlash uchun ishlatiladigan port raqami.",
+            "ru": "IP-адрес — это номер порта, используемый для идентификации конкретного приложения на устройстве.",
+            "en": "An IP address is a port number used to identify a specific application running on a device."
+          },
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "number": 32,
+      "category": "HTTP, Networks & Python",
+      "is_code": false,
+      "question": {
+        "uz": "Subnet mask (kichik tarmoq niqobi) nima?",
+        "ru": "Что такое маска подсети?",
+        "en": "What is a subnet mask?"
+      },
+      "correct_option": "B",
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Subnet mask — tarmoqning standart shlyuzini aniqlash uchun ishlatiladigan manzil.",
+            "ru": "Маска подсети — это адрес, используемый для определения шлюза по умолчанию в сети.",
+            "en": "A subnet mask is the address used to identify the default gateway of a network."
+          },
+          "is_correct": false
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Subnet mask — IP-manzilni tarmoq va tugun qismlariga ajratadigan, qaysi qism tarmoqni va qaysi qism qurilmani aniqlashini belgilaydigan 32-bitli son.",
+            "ru": "Маска подсети — это 32-битное число, разделяющее IP-адрес на сетевую и узловую части, определяя, какая часть идентифицирует сеть, а какая — устройство.",
+            "en": "A subnet mask is a 32-bit number that divides an IP address into network and host portions, determining which part identifies the network and which identifies the device."
+          },
+          "is_correct": true
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Subnet mask — ishlab chiqaruvchi tomonidan qurilma tarmoq interfeysiga beriladigan noyob identifikator.",
+            "ru": "Маска подсети — это уникальный идентификатор сетевого интерфейса устройства, присваиваемый производителем.",
+            "en": "A subnet mask is a unique identifier assigned to a device's network interface by the manufacturer."
+          },
+          "is_correct": false
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Subnet mask — domen nomlarini IP-manzillarga moslashtiruvchi jadval.",
+            "ru": "Маска подсети — это таблица, сопоставляющая доменные имена с IP-адресами.",
+            "en": "A subnet mask is a table that maps domain names to IP addresses."
+          },
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "number": 33,
+      "category": "HTTP, Networks & Python",
+      "is_code": false,
+      "question": {
+        "uz": "TCP/IP nima?",
+        "ru": "Что такое TCP/IP?",
+        "en": "What is TCP/IP?"
+      },
+      "correct_option": "C",
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "TCP/IP — faqat domen nomlarini IP-manzillarga aylantirish bilan shug‘ullanadigan yagona protokol.",
+            "ru": "TCP/IP — это единственный протокол, отвечающий исключительно за преобразование доменных имён в IP-адреса.",
+            "en": "TCP/IP is a single protocol responsible only for translating domain names into IP addresses."
+          },
+          "is_correct": false
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "TCP/IP — veb-sahifalar tarkibini tuzish uchun ishlatiladigan belgilash tili.",
+            "ru": "TCP/IP — это язык разметки, используемый для структурирования содержимого веб-страниц.",
+            "en": "TCP/IP is a markup language used to structure content on web pages."
+          },
+          "is_correct": false
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "TCP/IP — internetdagi tarmoq qurilmalarini bog‘lash uchun ishlatiladigan, ma’lumotlar qanday paketlarga bo‘linishi, manzillanishi, uzatilishi, marshrutlanishi va qabul qilinishini belgilaydigan aloqa protokollari to‘plami.",
+            "ru": "TCP/IP — это набор протоколов связи, используемых для объединения сетевых устройств в интернете, определяющих, как данные разбиваются на пакеты, адресуются, передаются, маршрутизируются и принимаются.",
+            "en": "TCP/IP is a suite of communication protocols used to interconnect network devices on the Internet, defining how data is packetized, addressed, transmitted, routed, and received."
+          },
+          "is_correct": true
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "TCP/IP — faqat HTTPS orqali uzatiladigan ma’lumotlarni shifrlash uchun ishlatiladigan xavfsizlik protokoli.",
+            "ru": "TCP/IP — это протокол безопасности, используемый исключительно для шифрования данных, передаваемых по HTTPS.",
+            "en": "TCP/IP is a security protocol used exclusively for encrypting data transmitted over HTTPS."
+          },
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "category": "HTTP, Networks & Python",
+      "is_code": false,
+      "question": {
+        "uz": "Python'da tarmoqlanish (branching)ni bildiruvchi instruksiya qaysi?",
+        "ru": "Какая инструкция обозначает ветвление (branching) в Python?",
+        "en": "Which statement represents branching in Python?"
+      },
+      "correct_option": "B",
+      "explanation": {
+        "uz": "Python'da shartli tarmoqlanish uchun `if` (shuningdek `elif`, `else` va `match`) ishlatiladi. `for` va `while` esa sikl operatorlaridir.",
+        "ru": "Для ветвления в Python используется `if` (а также `elif`, `else` и `match`). `for` и `while` — это циклы.",
+        "en": "In Python, `if` (along with `elif`, `else`, and `match`) is used for conditional branching, while `for` and `while` are loops."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "for",
+            "ru": "for",
+            "en": "for"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "if / elif / else",
+            "ru": "if / elif / else",
+            "en": "if / elif / else"
+          },
+          "is_correct": true
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "while",
+            "ru": "while",
+            "en": "while"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "def",
+            "ru": "def",
+            "en": "def"
+          },
+          "is_correct": false
+        }
+      ],
+      "id": 34,
+      "number": 34
+    },
+    {
+      "category": "HTTP, Networks & Python",
+      "is_code": false,
+      "question": {
+        "uz": "Python'da \"zaif\" (`weakref`) havolalar bilan \"kuchli\" (strong) havolalar o'rtasidagi farq nimada?",
+        "ru": "В чём разница между «слабыми» (`weakref`) и «сильными» (strong) ссылками в Python?",
+        "en": "What is the difference between weak (`weakref`) and strong references in Python?"
+      },
+      "correct_option": "C",
+      "explanation": {
+        "uz": "Kuchli havola obyektning reference count'ini oshirib, uni garbage collector o'chirib yuborishidan saqlaydi. Zaif havola (`weakref`) esa reference count'ni oshirmaydi va boshqa kuchli havolalar qolmasa, obyekt xotiradan tozalanishi mumkin.",
+        "ru": "Сильная ссылка увеличивает счётчик ссылок объекта и удерживает его от удаления сборщиком мусора. Слабая ссылка (`weakref`) не увеличивает счётчик ссылок, поэтому объект может быть удалён, если других сильных ссылок не осталось.",
+        "en": "A strong reference increments an object's reference count and prevents garbage collection. A weak reference (`weakref`) does not increase the reference count, so the object can be collected when no strong references remain."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Zaif havola obyektning barcha atributlarini avtomatik muzlatib qo'yadi",
+            "ru": "Слабая ссылка автоматически делает все атрибуты объекта неизменяемыми",
+            "en": "A weak reference automatically freezes all object attributes"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Kuchli havola faqat global o'zgaruvchilarda, zaif havola esa faqat lokal o'zgaruvchilarda ishlaydi",
+            "ru": "Сильные ссылки работают только для глобальных переменных, а слабые — для локальных",
+            "en": "Strong references only work globally while weak references only work locally"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Zaif havola (`weakref`) obyektning reference count'ini oshirmaydi va garbage collector tomonidan o'chirilishiga to'sqinlik qilmaydi",
+            "ru": "Слабая ссылка (`weakref`) не увеличивает счётчик ссылок и не мешает сборщику мусора удалить объект",
+            "en": "A weak reference (`weakref`) does not increment the reference count and does not prevent garbage collection"
+          },
+          "is_correct": true
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Python'da zaif va kuchli havolalar o'rtasida hech qanday farq yo'q",
+            "ru": "В Python нет никакой разницы между слабыми и сильными ссылками",
+            "en": "There is no difference between weak and strong references in Python"
+          },
+          "is_correct": false
+        }
+      ],
+      "id": 35,
+      "number": 35
+    },
+    {
+      "category": "HTTP, Networks & Python",
+      "is_code": false,
+      "question": {
+        "uz": "Python'da chaqiruvlar stekida (Call Stack) nima saqlanadi?",
+        "ru": "Что хранится в стеке вызовов (Call Stack) в Python?",
+        "en": "What is stored in the Call Stack in Python?"
+      },
+      "correct_option": "A",
+      "explanation": {
+        "uz": "Chaqiruvlar steki hozir bajarilayotgan funksiyalarning stek freymlarini (lokal o'zgaruvchilar, argumentlar va qaytish manzili) LIFO tartibida saqlaydi.",
+        "ru": "Стек вызовов хранит фреймы активных вызовов функций (локальные переменные, аргументы и точку возврата) по принципу LIFO.",
+        "en": "The Call Stack stores stack frames for active function calls (local variables, arguments, and return addresses) in LIFO order."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Faol funksiya chaqiruvlarining freymlari (lokal o'zgaruvchilar, argumentlar va qaytish nuqtasi)",
+            "ru": "Фреймы активных вызовов функций (локальные переменные, аргументы и точка возврата)",
+            "en": "Frames of active function calls (local variables, arguments, and return addresses)"
+          },
+          "is_correct": true
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Faqat dasturdagi barcha import qilingan modullar ro'yxati",
+            "ru": "Только список всех импортированных модулей программы",
+            "en": "Only the list of all imported modules in the program"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Ma'lumotlar bazasi jadvallari va indekslari",
+            "ru": "Таблицы и индексы базы данных",
+            "en": "Database tables and indexes"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Faqat global konstantalar va statik fayllar",
+            "ru": "Только глобальные константы и статические файлы",
+            "en": "Only global constants and static files"
+          },
+          "is_correct": false
+        }
+      ],
+      "id": 36,
+      "number": 36
+    },
+    {
+      "category": "HTTP, Networks & Python",
+      "is_code": true,
+      "question": {
+        "uz": "Python klassida maxfiy (private) metodni konvensiya bo'yicha qanday e'lon qilish mumkin (name mangling bilan)?",
+        "ru": "Как в классе Python по соглашению объявляют приватный метод (с name mangling)?",
+        "en": "How is a private method declared by convention in a Python class (with name mangling)?"
+      },
+      "correct_option": "D",
+      "explanation": {
+        "uz": "Python'da metod nomi oldiga ikkita pastki chiziq (`__`) qo'yish (`def __secret(self):`) name mangling mexanizmini ishga tushirib, uni klass ichidagi private metod sifatida belgilaydi (`_ClassName__secret`).",
+        "ru": "В Python два символа подчёркивания в начале имени (`def __secret(self):`) включают name mangling и обозначают приватный метод класса (`_ClassName__secret`).",
+        "en": "In Python, prefixing a method name with double underscores (`def __secret(self):`) triggers name mangling to mark it as private (`_ClassName__secret`)."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "private def secret(self):",
+            "ru": "private def secret(self):",
+            "en": "private def secret(self):"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "def #secret(self):",
+            "ru": "def #secret(self):",
+            "en": "def #secret(self):"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "def secret!(self):",
+            "ru": "def secret!(self):",
+            "en": "def secret!(self):"
+          },
+          "is_correct": false
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "def __secret(self):",
+            "ru": "def __secret(self):",
+            "en": "def __secret(self):"
+          },
+          "is_correct": true
+        }
+      ],
+      "id": 37,
+      "number": 37
     }
   ]
 }
