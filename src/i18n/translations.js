@@ -38,6 +38,11 @@ export const translations = {
         desc: "HTTP metodlari, tarmoq protokollari, ES6+ va zamonaviy JavaScript",
         badge: "23 ta savol (3 tilda)",
       },
+      http_java: {
+        title: "HTTP, Tarmoqlar & Java",
+        desc: "HTTP metodlari, tarmoq protokollari, Core Java, OOP va Collections",
+        badge: "30 ta savol (3 tilda)",
+      },
     },
     actions: {
       startPractice: "Mashqni boshlash",
@@ -90,7 +95,7 @@ export const translations = {
     },
     exam: {
       title: "Haqiqiy imtihon rejimi",
-      rules: "Qoidalar: 30 ta tasodifiy savol, 1 soat (60 daqiqa) vaqt (DevOps: 80%, C / JS / SQL / Algoritmlar: 50%).",
+      rules: "Qoidalar: 30 ta tasodifiy savol, 1 soat (60 daqiqa) vaqt (DevOps: 80%, C / JS / Java / SQL / Algoritmlar: 50%).",
       passingScore: "O'tish chegarasi",
       yourScore: "Sizning natijangiz",
       timeLeft: "Qolgan vaqt",
@@ -166,6 +171,11 @@ export const translations = {
         desc: "Методы HTTP, сетевые протоколы, ES6+ и современный JS",
         badge: "23 вопроса (на 3 языках)",
       },
+      http_java: {
+        title: "HTTP, Сети и Java",
+        desc: "Методы HTTP, сетевые протоколы, Core Java, ООП и Collections",
+        badge: "30 вопросов (на 3 языках)",
+      },
     },
     actions: {
       startPractice: "Начать тренировку",
@@ -218,7 +228,7 @@ export const translations = {
     },
     exam: {
       title: "Реальный экзаменационный режим",
-      rules: "Правила: 30 случайных вопросов, 1 час (60 минут). DevOps: проходной 80%, C / JS / SQL / Алгоритмы: 50%.",
+      rules: "Правила: 30 случайных вопросов, 1 час (60 минут). DevOps: проходной 80%, C / JS / Java / SQL / Алгоритмы: 50%.",
       passingScore: "Проходной балл",
       yourScore: "Ваш результат",
       timeLeft: "Осталось времени",
@@ -294,6 +304,11 @@ export const translations = {
         desc: "HTTP methods, network protocols, ES6+, and modern JavaScript",
         badge: "23 questions (in 3 languages)",
       },
+      http_java: {
+        title: "HTTP, Networking & Java",
+        desc: "HTTP methods, network protocols, Core Java, OOP, and Collections",
+        badge: "30 questions (in 3 languages)",
+      },
     },
     actions: {
       startPractice: "Start Practice",
@@ -346,7 +361,7 @@ export const translations = {
     },
     exam: {
       title: "Official Exam Simulation",
-      rules: "Rules: 30 randomized questions, 1 hour (60 minutes). DevOps: 80% passing score, C / JS / SQL / Algorithms: 50%.",
+      rules: "Rules: 30 randomized questions, 1 hour (60 minutes). DevOps: 80% passing score, C / JS / Java / SQL / Algorithms: 50%.",
       passingScore: "Passing score",
       yourScore: "Your score",
       timeLeft: "Time Left",

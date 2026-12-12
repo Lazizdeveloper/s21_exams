@@ -2,6 +2,7 @@ import devopsData from './devops.json';
 import cTheoryData from './c_theory.json';
 import sqlData from './sql.json';
 import httpJsData from './http_js.json';
+import httpJavaData from './java.json';
 import algorithmsData from './algorithms.json';
 
 export const DEFAULT_PRACTICE_COUNT = 30;
@@ -51,6 +52,19 @@ export const CATEGORIES = [
     passingScorePercent: 50, // JS/Networking requires 50% to pass
     isMultilingual: true,
     rawQuestions: httpJsData.questions,
+  },
+  {
+    id: 'http_java',
+    key: 'http_java',
+    icon: 'Coffee',
+    color: 'from-rose-500 to-red-600',
+    totalQuestions: httpJavaData.questions.length,
+    practiceQuestionCount: 30,
+    examQuestionCount: 30,
+    examDurationMinutes: 60,
+    passingScorePercent: 50, // Java/Networking requires 50% to pass
+    isMultilingual: true,
+    rawQuestions: httpJavaData.questions,
   },
   {
     id: 'sql',

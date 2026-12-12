@@ -1,5 +1,5 @@
 import React from 'react';
-import { Terminal, Globe, Database, Cpu, Network, BookOpen, CheckCircle, ArrowRight } from 'lucide-react';
+import { Terminal, Globe, Database, Cpu, Network, Coffee, BookOpen, CheckCircle, ArrowRight } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 
 const ICONS = {
@@ -8,6 +8,7 @@ const ICONS = {
   Database,
   Cpu,
   Network,
+  Coffee,
 };
 
 export default function CategoryCard({ category, onSelectPractice, onSelectExam, onSelectCatalog }) {
